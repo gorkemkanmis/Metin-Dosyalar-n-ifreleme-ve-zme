@@ -1,0 +1,3 @@
+Günümüzde veri güvenliği; bireysel kullanıcıların kişisel dosyalarından kurumsal sistemlerin kritik kayıtlarına kadar her ölçekte temel bir ihtiyaç haline gelmiştir. Bu proje, metin tabanlı dosyaların yetkisiz erişime karşı korunması için modern kriptografi yaklaşımını temel alan hibrit şifreleme mimarisi ile geliştirilmiştir.
+
+Klasik olarak tek bir algoritmayı çalıştıran basit bir örnek yerine; kriptografi mantığı, yazılım mimarisi, kullanıcı deneyimi (GUI) ve mühendislik süreci (modüler yapı + GitHub sürüm kontrolü) birlikte ele alınmıştır. Amaç; bir dosyayı güvenli biçimde şifreleyip daha sonra doğru anahtarla eksiksiz biçimde geri çözebilen bir sistem kurarak, güncel güvenlik sistemlerinin temel mantığını küçük ölçekte modellemektir.
